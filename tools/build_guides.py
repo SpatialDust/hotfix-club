@@ -30,7 +30,7 @@ def _data_uri(path, mime):
     return f"data:{mime};base64," + base64.b64encode(path.read_bytes()).decode()
 FONT_DIR = SITE / "assets" / "fonts"
 FONT_URIS = {f.stem: _data_uri(f, "font/ttf") for f in FONT_DIR.glob("*.ttf")}
-MASCOT = _data_uri(SITE / "assets" / "img" / "patch.svg", "image/svg+xml")
+MASCOT = _data_uri(SITE / "assets" / "img" / "patch-3d.png", "image/png")
 BRAND = json.loads((ROOT / "brand.json").read_text())
 
 MAX_SCALE, MIN_SCALE, STEP = 1.30, 0.72, 0.03

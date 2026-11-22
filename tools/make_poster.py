@@ -33,7 +33,7 @@ def uri(p, mime):
 
 
 FONTS = {f.stem: uri(f, "font/ttf") for f in (ROOT / "site/assets/fonts").glob("*.ttf")}
-MASCOT = uri(ROOT / "site/assets/img/patch.svg", "image/svg+xml")
+MASCOT = uri(ROOT / "site/assets/img/patch-3d.png", "image/png")
 
 TPL = Template(r"""<!doctype html><html><head><meta charset="utf-8"><style>
 @font-face{font-family:SG;src:url({{F.SpaceGrotesk}});font-weight:300 700}
