@@ -1,0 +1,14 @@
+{
+  "name": "Hotfix Club",
+  "handle": "@hotfix.club",
+  "short": "hotfix.club",
+  "tagline": "Security and build fixes for people who ship with AI.",
+  "site_url": "https://spatialdust.github.io/hotfix-club/",
+  "contact_email": "",
+  "newsletter": {
+    "provider": "buttondown",
+    "username": "",
+    "pitch": "One fix a week for apps built with AI. No spam, unsubscribe anytime."
+  },
+  "disclosure": "Some tool links may be affiliate links. They never change what we recommend."
+}

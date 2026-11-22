@@ -1,0 +1,41 @@
+[
+  {
+    "slug": "database-lockdown",
+    "keyword": "LOCK",
+    "title": "Lock Down Your Database",
+    "accent": "Lock Down",
+    "subtitle": "The Supabase and Firebase rules that keep strangers out of your users' data.",
+    "tag": "SECURITY",
+    "level": "Beginner to intermediate",
+    "minutes": 90,
+    "updated": "2026-11-21",
+    "pages": 14,
+    "cover": "guides/database-lockdown/p01.png"
+  },
+  {
+    "slug": "leaked-key-rescue",
+    "keyword": "KEYS",
+    "title": "The Leaked Key Rescue Kit",
+    "accent": "Leaked Key",
+    "subtitle": "Find, kill and prevent leaked API keys in your vibe-coded app, in about an hour.",
+    "tag": "SECURITY",
+    "level": "Beginner",
+    "minutes": 60,
+    "updated": "2026-11-21",
+    "pages": 13,
+    "cover": "guides/leaked-key-rescue/p01.png"
+  },
+  {
+    "slug": "ship-it-checklist",
+    "keyword": "SHIP",
+    "title": "The Ship-It Checklist",
+    "accent": "Ship-It",
+    "subtitle": "20 checks to run before real users touch your vibe-coded app.",
+    "tag": "LAUNCH",
+    "level": "Beginner",
+    "minutes": 120,
+    "updated": "2026-11-21",
+    "pages": 13,
+    "cover": "guides/ship-it-checklist/p01.png"
+  }
+]

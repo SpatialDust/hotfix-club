@@ -1,0 +1,31 @@
+{
+  "name": "Hotfix Club",
+  "handle": "@hotfix.club",
+  "short": "hotfix.club",
+  "tagline": "Security and build fixes for people who ship with AI.",
+  "site_url": "https://spatialdust.github.io/hotfix-club/",
+  "contact_email": "",
+  "colors": {
+    "ink": "#111311",
+    "ink2": "#1C1F1C",
+    "lime": "#C8FF2E",
+    "lime_dark": "#9BCC12",
+    "cream": "#F3F0E6",
+    "paper": "#FBFAF5",
+    "coral": "#FF5A4E",
+    "muted": "#6D716B",
+    "line": "#D9D5C8"
+  },
+  "fonts": {
+    "display": "Space Grotesk",
+    "body": "Inter",
+    "mono": "JetBrains Mono"
+  },
+  "newsletter": {
+    "provider": "buttondown",
+    "username": "",
+    "pitch": "One fix a week for apps built with AI. No spam, unsubscribe anytime."
+  },
+  "dm_template": "Here's your free guide 👉 {url}\n\nType {keyword} into the search box if the link doesn't open. Want the next one? Turn on post notifications.",
+  "disclosure": "Some tool links may be affiliate links. They never change what we recommend."
+}

@@ -1,0 +1,151 @@
+[
+  {
+    "id": "01-keys-post",
+    "format": "post",
+    "badge": "SECURITY CHECK",
+    "headline": "Your AI pasted your API key where anyone can read it",
+    "accent": "anyone can read it",
+    "terminal_title": "gitleaks · example output",
+    "terminal": [
+      "$ gitleaks git -v .",
+      "! Finding: OPENAI_KEY=sk-proj-••••••••Q7aF",
+      "# File: src/lib/ai.ts   Commit: 3f9c2e1",
+      "! Finding: VITE_STRIPE_SECRET=sk_live_••••9xK2",
+      "# File: .env   Commit: a81d07b",
+      "! 2 leaks found in 214 commits",
+      "+ next: rotate first, then scrub history"
+    ],
+    "keyword": "KEYS",
+    "cta": "for the free leak rescue kit"
+  },
+  {
+    "id": "02-lock-post",
+    "format": "post",
+    "badge": "DATA LEAK RISK",
+    "headline": "Anyone with your app's public key can read this table",
+    "accent": "read this table",
+    "sub": "Unless Row Level Security is on. Check yours in 60 seconds.",
+    "terminal_title": "curl · example",
+    "terminal": [
+      "$ curl \"$URL/rest/v1/profiles?select=*\" \\",
+      "$   -H \"apikey: $PUBLIC_KEY\"",
+      "! [{\"email\":\"maya@…\",\"plan\":\"pro\"},",
+      "!  {\"email\":\"dev@…\",\"plan\":\"free\"}, …]",
+      "# RLS off on public.profiles",
+      "+ after the fix: []"
+    ],
+    "keyword": "LOCK",
+    "cta": "for the free database lockdown guide"
+  },
+  {
+    "id": "03-ship-post",
+    "format": "post",
+    "badge": "BEFORE YOU LAUNCH",
+    "headline": "20 checks your vibe-coded app needs before real users show up",
+    "accent": "20 checks",
+    "terminal_title": "launch-score.txt",
+    "terminal": [
+      "+ ✓ no secrets in the browser bundle",
+      "+ ✓ RLS on every table",
+      "! ✗ webhook signature not verified",
+      "! ✗ no rate limit on /api/chat",
+      "+ ✓ backups + a tested restore",
+      "# score 17/20 → ship, fix the rest"
+    ],
+    "keyword": "SHIP",
+    "cta": "for the free launch checklist"
+  },
+  {
+    "id": "01-keys-reel-cover",
+    "format": "reel",
+    "badge": "SECURITY CHECK",
+    "headline": "Your AI pasted your API key where anyone can read it",
+    "accent": "anyone can read it",
+    "terminal_title": "gitleaks · example output",
+    "terminal": [
+      "$ gitleaks git -v .",
+      "! Finding: OPENAI_KEY=sk-proj-••••••••Q7aF",
+      "! Finding: VITE_STRIPE_SECRET=sk_live_••••9xK2",
+      "! 2 leaks found in 214 commits"
+    ],
+    "keyword": "KEYS",
+    "cta": "for the free leak rescue kit"
+  },
+  {
+    "id": "02-lock-reel-cover",
+    "format": "reel",
+    "badge": "DATA LEAK RISK",
+    "headline": "Anyone with your app's public key can read this table",
+    "accent": "read this table",
+    "terminal_title": "curl · example",
+    "terminal": [
+      "$ curl \"$URL/rest/v1/profiles?select=*\"",
+      "! [{\"email\":\"maya@…\",\"plan\":\"pro\"}, …]",
+      "# RLS off on public.profiles",
+      "+ after the fix: []"
+    ],
+    "keyword": "LOCK",
+    "cta": "for the free lockdown guide"
+  },
+  {
+    "id": "03-ship-reel-cover",
+    "format": "reel",
+    "badge": "BEFORE YOU LAUNCH",
+    "headline": "20 checks your vibe-coded app needs before real users show up",
+    "accent": "20 checks",
+    "terminal_title": "launch-score.txt",
+    "terminal": [
+      "+ ✓ no secrets in the browser bundle",
+      "! ✗ webhook signature not verified",
+      "! ✗ no rate limit on /api/chat",
+      "# score 17/20"
+    ],
+    "keyword": "SHIP",
+    "cta": "for the free launch checklist"
+  },
+  {
+    "id": "site-og",
+    "format": "og",
+    "right": "FREE GUIDES",
+    "headline": "Type the word you commented.",
+    "accent": "commented",
+    "sub": "Free security and launch guides for people who ship with AI.",
+    "mascot": true
+  },
+  {
+    "id": "01-keys-end",
+    "format": "post",
+    "right": "SWIPE DONE",
+    "badge": "FREE · NO SIGN-UP",
+    "headline": "Want all 13 pages and the copy-paste prompts?",
+    "accent": "13 pages",
+    "sub": "Comment the keyword and we'll DM you the link. Or type it on the site in our bio.",
+    "mascot": true,
+    "keyword": "KEYS",
+    "cta": "and it's in your DMs"
+  },
+  {
+    "id": "02-lock-end",
+    "format": "post",
+    "right": "SWIPE DONE",
+    "badge": "FREE · NO SIGN-UP",
+    "headline": "Want all 14 pages and the copy-paste prompts?",
+    "accent": "14 pages",
+    "sub": "Comment the keyword and we'll DM you the link. Or type it on the site in our bio.",
+    "mascot": true,
+    "keyword": "LOCK",
+    "cta": "and it's in your DMs"
+  },
+  {
+    "id": "03-ship-end",
+    "format": "post",
+    "right": "SWIPE DONE",
+    "badge": "FREE · NO SIGN-UP",
+    "headline": "Want the full 20-check scorecard and prompts?",
+    "accent": "20-check scorecard",
+    "sub": "Comment the keyword and we'll DM you the link. Or type it on the site in our bio.",
+    "mascot": true,
+    "keyword": "SHIP",
+    "cta": "and it's in your DMs"
+  }
+]
