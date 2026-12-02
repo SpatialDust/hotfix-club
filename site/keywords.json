@@ -1,5 +1,19 @@
 [
   {
+    "keyword": "ADMIN",
+    "slug": "lock-the-staff-room",
+    "title": "Lock the Staff Room",
+    "url": "https://spatialdust.github.io/hotfix-club/g/lock-the-staff-room/",
+    "dm_message": "Here's your free guide 👉 https://spatialdust.github.io/hotfix-club/g/lock-the-staff-room/\n\nType ADMIN into the search box if the link doesn't open. Want the next one? Turn on post notifications."
+  },
+  {
+    "keyword": "KEY",
+    "slug": "the-smaller-key",
+    "title": "The Smaller Key",
+    "url": "https://spatialdust.github.io/hotfix-club/g/the-smaller-key/",
+    "dm_message": "Here's your free guide 👉 https://spatialdust.github.io/hotfix-club/g/the-smaller-key/\n\nType KEY into the search box if the link doesn't open. Want the next one? Turn on post notifications."
+  },
+  {
     "keyword": "LOCK",
     "slug": "database-lockdown",
     "title": "Lock Down Your Database",

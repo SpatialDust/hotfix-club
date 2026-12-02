@@ -1,5 +1,31 @@
 [
   {
+    "slug": "lock-the-staff-room",
+    "keyword": "ADMIN",
+    "title": "Lock the Staff Room",
+    "accent": "Staff Room",
+    "subtitle": "The three patches from Breach Report",
+    "tag": "SECURITY",
+    "level": "Beginner",
+    "minutes": 60,
+    "updated": "2026-12-02",
+    "pages": 9,
+    "cover": "guides/lock-the-staff-room/p01.png"
+  },
+  {
+    "slug": "the-smaller-key",
+    "keyword": "KEY",
+    "title": "The Smaller Key",
+    "accent": "Smaller Key",
+    "subtitle": "The three patches from Breach Report",
+    "tag": "SECURITY",
+    "level": "Beginner to intermediate",
+    "minutes": 75,
+    "updated": "2026-12-02",
+    "pages": 8,
+    "cover": "guides/the-smaller-key/p01.png"
+  },
+  {
     "slug": "database-lockdown",
     "keyword": "LOCK",
     "title": "Lock Down Your Database",

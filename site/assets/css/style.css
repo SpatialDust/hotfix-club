@@ -132,3 +132,24 @@ nav { display: flex; align-items: center; gap: 6px; }
   .navlink { padding: 8px; }
 }
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
+
+/* ---- kit / funnel ---- */
+.kit-hero { display: grid; grid-template-columns: 1.2fr 1fr; gap: 32px; align-items: center; padding: 48px 0 24px; }
+.kit-hero h1 { font: 800 clamp(34px, 5vw, 56px)/1.05 var(--display); margin: 14px 0; letter-spacing: -.02em; }
+.kit-hero .price { font: 800 44px var(--display); margin: 10px 0 4px; }
+.kit-hero .price small { font: 500 15px var(--body); color: var(--muted); margin-left: 8px; }
+.kit-card { background: var(--card); border: 1px solid var(--line); border-radius: var(--r); padding: 22px; }
+.kit-card ul { padding-left: 18px; margin: 0; }
+.kit-card li { margin-bottom: 10px; font-size: 15px; }
+.kit-card .kicker { margin-bottom: 12px; }
+.faq details { border-top: 1px solid var(--line); padding: 14px 0; }
+.faq summary { cursor: pointer; font: 700 16px var(--display); }
+.faq p { margin: 10px 0 0; color: var(--muted); }
+.soon { display: inline-block; font: 700 13px var(--mono); background: var(--coral); color: #fff; padding: 6px 10px; border-radius: 6px; }
+.signup form { display: flex; gap: 10px; flex-wrap: wrap; }
+.signup input { flex: 1 1 200px; font: 500 15px var(--body); padding: 12px 14px; border: 1px solid var(--line); border-radius: 12px; background: var(--bg2); color: var(--text); }
+.home-signup { margin-top: 28px; }
+@media (max-width: 760px) { .kit-hero { grid-template-columns: 1fr; } }
+.funnel-row { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; margin-top: 32px; }
+.funnel-row .box:only-child { grid-column: 1 / -1; max-width: 640px; }
+@media (max-width: 760px) { .funnel-row { grid-template-columns: 1fr; } }

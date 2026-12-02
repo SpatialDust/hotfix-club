@@ -81,6 +81,7 @@
       <section class="wrap">
         <div class="section-h"><h2 id="list-h">All guides</h2><span class="muted" id="count"></span></div>
         <div class="grid" id="grid"></div>
+        <div class="funnel-row">${kitTeaserHTML()}${signupHTML("home")}</div>
       </section>`;
     const input = $("#kw"), grid = $("#grid"), hint = $("#hint");
     const draw = () => {
@@ -119,14 +120,7 @@
       `<div class="prompt"><div class="pt"><span>${esc(p.title)}</span><button class="copy" data-p="${i}">Copy</button></div><pre>${esc(p.text)}</pre></div>`).join("");
     const pages = m.images.map((f, i) =>
       `<figure data-i="${i}"><img src="guides/${esc(m.slug)}/${esc(f)}" alt="${esc((m.text && m.text[i]) || `Page ${i + 1}`).slice(0, 300)}" loading="${i < 2 ? "eager" : "lazy"}" width="1080" height="1350"><figcaption>${i + 1}/${m.pages}</figcaption></figure>`).join("");
-    const nl = CFG.newsletter && CFG.newsletter.username ? `
-      <div class="box signup"><h3>Get the next fix by email</h3>
-        <form action="https://buttondown.com/api/emails/embed-subscribe/${esc(CFG.newsletter.username)}" method="post" target="_blank">
-          <label for="em" class="sr">Email</label>
-          <input id="em" type="email" name="email" required placeholder="you@example.com">
-          <input type="hidden" name="tag" value="${esc(m.keyword)}">
-          <button class="btn" type="submit">Subscribe</button>
-        </form><p class="small">${esc(CFG.newsletter.pitch || "")}</p></div>` : "";
+    const nl = signupHTML(m.keyword);
     const others = GUIDES.filter((g) => g.slug !== m.slug).slice(0, 3);
 
     main.innerHTML = `
@@ -154,6 +148,7 @@
             ${prompts ? `<div class="box"><h3>Copy-paste prompts</h3>${prompts}</div>` : ""}
             ${tools ? `<div class="box"><h3>Tools mentioned</h3><ul>${tools}</ul>${CFG.disclosure ? `<p class="small">${esc(CFG.disclosure)}</p>` : ""}</div>` : ""}
             ${nl}
+            ${kitTeaserHTML()}
             ${sources ? `<div class="box"><h3>Sources</h3><ul>${sources}</ul></div>` : ""}
             ${others.length ? `<div class="box"><h3>More guides</h3><ul>${others.map((g) => `<li><a href="#/g/${esc(g.slug)}">${esc(g.title)}</a> <span class="pill dim">${esc(g.keyword)}</span></li>`).join("")}</ul></div>` : ""}
           </aside>
@@ -173,6 +168,57 @@
     $("#pages").addEventListener("click", (e) => {
       const f = e.target.closest("figure"); if (f) openLightbox(m, +f.dataset.i);
     });
+  }
+
+
+  // ---------- funnel helpers ----------
+  function signupHTML(tag, cls = "") {
+    if (!(CFG.newsletter && CFG.newsletter.username)) return "";
+    return `<div class="box signup ${cls}"><h3>Get the next fix by email</h3>
+      <form action="https://buttondown.com/api/emails/embed-subscribe/${esc(CFG.newsletter.username)}" method="post" target="_blank">
+        <label for="em-${esc(tag)}" class="sr">Email</label>
+        <input id="em-${esc(tag)}" type="email" name="email" required placeholder="you@example.com">
+        <input type="hidden" name="tag" value="${esc(tag)}">
+        <button class="btn" type="submit">Subscribe</button>
+      </form><p class="small">${esc(CFG.newsletter.pitch || "")}</p></div>`;
+  }
+  function kitTeaserHTML() {
+    if (!(CFG.kit && CFG.kit.enabled)) return "";
+    return `<div class="box"><span class="kicker">THE KIT</span><h3 style="margin-top:12px">${esc(CFG.kit.name)}</h3>
+      <p class="muted">${esc(CFG.kit.pitch)}</p><a class="btn" href="#/kit">See what's inside →</a></div>`;
+  }
+
+  function renderKit() {
+    const k = CFG.kit || {};
+    setTitle(k.name || "Kit");
+    const cta = k.checkout_url
+      ? `<a class="btn" href="${esc(k.checkout_url)}" target="_blank" rel="noopener">Get the Kit · ${esc(k.price)}</a>`
+      : `<span class="soon">OPENS SOON</span><p class="small" style="margin-top:10px">Join the email list and you'll get the launch price first.</p>`;
+    main.innerHTML = `<div class="wrap">
+      <section class="kit-hero">
+        <div><span class="kicker">ONE PAYMENT · UPDATES INCLUDED</span>
+          <h1>${esc(k.name || "")}</h1>
+          <p class="lead">${esc(k.pitch || "")}</p>
+          <div class="price">${esc(k.price || "")}<small>no subscription</small></div>
+          ${cta}
+        </div>
+        <div class="kit-card"><span class="kicker">WHAT'S INSIDE</span>
+          <ul>${(k.includes || []).map((i) => `<li>${esc(i)}</li>`).join("")}</ul></div>
+      </section>
+      ${signupHTML("kit", "home-signup")}
+      <section class="faq" style="margin-top:28px"><h2>Questions</h2>
+        ${(k.faq || []).map(([q, a]) => `<details><summary>${esc(q)}</summary><p>${esc(a)}</p></details>`).join("")}
+      </section>
+      <p class="small muted" style="margin-top:24px">${esc(CFG.disclosure || "")}</p>
+    </div>`;
+  }
+
+  function renderGo(slug) {
+    const url = CFG.go && CFG.go[slug];
+    if (!url) return renderMissing(slug);
+    setTitle("Redirecting");
+    main.innerHTML = `<div class="wrap prose"><p class="muted" style="padding:40px 0">Sending you to <a href="${esc(url)}" rel="noopener sponsored">${esc(url)}</a>…</p></div>`;
+    setTimeout(() => location.replace(url), 300);
   }
 
   function renderMissing(what) {
@@ -236,6 +282,8 @@
       return g ? (location.replace(`#/g/${g.slug}`)) : renderHome(decodeURIComponent(arg));
     }
     if (view === "about") return renderAbout();
+    if (view === "kit") return renderKit();
+    if (view === "go" && arg) return renderGo(decodeURIComponent(arg));
     const q = new URLSearchParams(location.search).get("k") || "";
     if (q) {
       const g = GUIDES.find((x) => norm(x.keyword) === norm(q));
