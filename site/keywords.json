@@ -7,6 +7,27 @@
     "dm_message": "Here's your free guide 👉 https://spatialdust.github.io/hotfix-club/g/lock-the-staff-room/\n\nType ADMIN into the search box if the link doesn't open. Want the next one? Turn on post notifications."
   },
   {
+    "keyword": "GATE",
+    "slug": "read-the-gate",
+    "title": "Read the Gate",
+    "url": "https://spatialdust.github.io/hotfix-club/g/read-the-gate/",
+    "dm_message": "Here's your free guide 👉 https://spatialdust.github.io/hotfix-club/g/read-the-gate/\n\nType GATE into the search box if the link doesn't open. Want the next one? Turn on post notifications."
+  },
+  {
+    "keyword": "BUNDLE",
+    "slug": "the-key-in-the-bundle",
+    "title": "The Key in the Bundle",
+    "url": "https://spatialdust.github.io/hotfix-club/g/the-key-in-the-bundle/",
+    "dm_message": "Here's your free guide 👉 https://spatialdust.github.io/hotfix-club/g/the-key-in-the-bundle/\n\nType BUNDLE into the search box if the link doesn't open. Want the next one? Turn on post notifications."
+  },
+  {
+    "keyword": "SCAN",
+    "slug": "the-notebook",
+    "title": "Clean the Notebook",
+    "url": "https://spatialdust.github.io/hotfix-club/g/the-notebook/",
+    "dm_message": "Here's your free guide 👉 https://spatialdust.github.io/hotfix-club/g/the-notebook/\n\nType SCAN into the search box if the link doesn't open. Want the next one? Turn on post notifications."
+  },
+  {
     "keyword": "KEY",
     "slug": "the-smaller-key",
     "title": "The Smaller Key",

@@ -13,6 +13,45 @@
     "cover": "guides/lock-the-staff-room/p01.png"
   },
   {
+    "slug": "read-the-gate",
+    "keyword": "GATE",
+    "title": "Read the Gate",
+    "accent": "Gate",
+    "subtitle": "The three patches from Breach Report",
+    "tag": "SECURITY",
+    "level": "Beginner",
+    "minutes": 60,
+    "updated": "2026-12-02",
+    "pages": 8,
+    "cover": "guides/read-the-gate/p01.png"
+  },
+  {
+    "slug": "the-key-in-the-bundle",
+    "keyword": "BUNDLE",
+    "title": "The Key in the Bundle",
+    "accent": "Bundle",
+    "subtitle": "The three patches from Breach Report",
+    "tag": "SECURITY",
+    "level": "Beginner to intermediate",
+    "minutes": 60,
+    "updated": "2026-12-02",
+    "pages": 8,
+    "cover": "guides/the-key-in-the-bundle/p01.png"
+  },
+  {
+    "slug": "the-notebook",
+    "keyword": "SCAN",
+    "title": "Clean the Notebook",
+    "accent": "Notebook",
+    "subtitle": "The three patches from Breach Report",
+    "tag": "SECURITY",
+    "level": "Beginner",
+    "minutes": 45,
+    "updated": "2026-12-02",
+    "pages": 8,
+    "cover": "guides/the-notebook/p01.png"
+  },
+  {
     "slug": "the-smaller-key",
     "keyword": "KEY",
     "title": "The Smaller Key",

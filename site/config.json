@@ -10,45 +10,5 @@
     "username": "",
     "pitch": "One fix a week for apps built with AI. No spam, unsubscribe anytime."
   },
-  "disclosure": "Some tool links may be affiliate links. They never change what we recommend.",
-  "kit": {
-    "enabled": true,
-    "name": "The Hotfix Kit",
-    "price": "$29",
-    "checkout_url": "",
-    "pitch": "Every prompt, scan script and checklist from the Breach Reports, in one folder you hand to your AI.",
-    "includes": [
-      "12 copy-paste hotfix prompts (admin lock, RLS policies, token inventory, pending.sh, soft deletes, rate limits, backups and more)",
-      "3 scan scripts: find open admin routes, list every secret an agent can read, check RLS on every Supabase table",
-      "The Ship-It checklist as a printable PDF and a Markdown file for your repo",
-      "An AGENTS.md / CLAUDE.md rules file that stops destructive commands before they run",
-      "Every case file from the channel, updated as new episodes drop"
-    ],
-    "faq": [
-      [
-        "Who is this for?",
-        "Anyone who built an app with Cursor, Claude Code, Lovable, Bolt, Replit or v0 and has real users on it."
-      ],
-      [
-        "Do I need to know how to code?",
-        "No. Every fix is a prompt you paste to your AI, plus a checkbox to confirm it worked."
-      ],
-      [
-        "Is it a subscription?",
-        "No. One payment, updates included."
-      ],
-      [
-        "Refunds?",
-        "If it doesn't find or fix anything in your app, email us within 14 days for a full refund."
-      ]
-    ]
-  },
-  "go": {
-    "supabase": "https://supabase.com/",
-    "railway": "https://railway.com/",
-    "backblaze": "https://www.backblaze.com/cloud-storage",
-    "1password": "https://1password.com/developers",
-    "cloudflare": "https://www.cloudflare.com/",
-    "sentry": "https://sentry.io/"
-  }
+  "disclosure": "Some tool links may be affiliate links. They never change what we recommend."
 }
